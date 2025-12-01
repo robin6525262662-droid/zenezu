@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Discord Clone AI",
+  "description": "A fully functional chat application UI modeled after Discord, featuring AI-powered simulated users that reply to your messages using the Gemini API.",
+  "requestFramePermissions": []
+}
